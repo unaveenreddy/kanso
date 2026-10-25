@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Kanso">
+  <rect width="512" height="512" rx="112" fill="#2563eb"/>
+  <g fill="#ffffff">
+    <rect x="132" y="252" width="56" height="120" rx="12"/>
+    <rect x="228" y="140" width="56" height="232" rx="12"/>
+    <rect x="324" y="204" width="56" height="168" rx="12"/>
+  </g>
+</svg>

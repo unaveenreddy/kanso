@@ -1,0 +1,19 @@
+# dependencies and build output
+node_modules
+dist
+*.tsbuildinfo
+
+# test output
+test-results
+playwright-report
+
+# local tooling and secrets
+.claude
+.vercel
+.env
+.env.*
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db

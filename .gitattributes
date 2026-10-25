@@ -1,0 +1,4 @@
+# Keep line endings the same on Windows and on Vercel's Linux build machines.
+* text=auto eol=lf
+*.png binary
+*.woff2 binary

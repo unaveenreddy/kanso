@@ -1,0 +1,136 @@
+@import "tailwindcss";
+
+/* Precision direction tokens (from design/styles/themes.css) */
+@theme {
+  /* Inter is bundled with the app (see main.tsx), so no request goes to Google Fonts. */
+  --font-sans: "Inter Variable", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --color-canvas: #fafafa;
+  --color-surface: #ffffff;
+  --color-surface-2: #f4f4f5;
+  --color-ink: #09090b;
+  --color-ink-2: #3f3f46;
+  /* muted/faint are text colours; every pairing is checked to >= 4.5:1 on surface, surface-2 and canvas. */
+  --color-muted: #5a5a64;
+  --color-faint: #6b6b75;
+  --color-line: #e4e4e7;
+  --color-line-strong: #d4d4d8;
+  --color-primary: #2563eb;
+  --color-primary-hover: #1d4ed8;
+  --color-primary-soft: #eff6ff;
+  /* Blue for text links and text buttons; --color-primary is for fills and icons. */
+  --color-link: #1d4ed8;
+  --color-danger: #c52222;
+  --color-danger-soft: #fef2f2;
+  --color-warn: #b45309;
+  --color-warn-soft: #fffbeb;
+
+  --radius-card: 8px;
+  --radius-column: 12px;
+  --shadow-card: 0 1px 2px rgba(9, 9, 11, 0.05);
+  --shadow-card-hover: 0 8px 20px -6px rgba(9, 9, 11, 0.14), 0 2px 4px rgba(9, 9, 11, 0.05);
+}
+
+:root {
+  color-scheme: light;
+  --chip-base: #ffffff;
+  --chip-ink: #000000;
+  --chip-mix: 55%; /* share of the label colour kept in chip text; the rest is --chip-ink */
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --chip-base: #18181b;
+  --chip-ink: #ffffff;
+  --chip-mix: 76%;
+
+  --color-canvas: #09090b;
+  --color-surface: #18181b;
+  --color-surface-2: #222226;
+  --color-ink: #fafafa;
+  --color-ink-2: #d4d4d8;
+  --color-muted: #a1a1aa;
+  --color-faint: #92929b;
+  --color-line: #2e2e33;
+  --color-line-strong: #3f3f46;
+  --color-primary: #2f6df0; /* white text on it is 4.6:1; as an icon on the dark surface it is 3.9:1 */
+  --color-primary-hover: #2563eb;
+  --color-primary-soft: #172554;
+  --color-link: #7db3ff;
+  --color-danger: #f87171;
+  --color-danger-soft: #3b1212;
+  --color-warn: #fbbf24;
+  --color-warn-soft: #3a2a08;
+
+  --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow-card-hover: 0 8px 20px -6px rgba(0, 0, 0, 0.6), 0 2px 4px rgba(0, 0, 0, 0.4);
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+/* Mobile browsers: 100% can extend under the address bar; dvh tracks the visible area. */
+@supports (height: 100dvh) {
+  #root {
+    height: 100dvh;
+  }
+}
+
+/* iOS zooms into inputs under 16px; keep text fields at 16px on touch screens. */
+@media (pointer: coarse) {
+  input,
+  textarea,
+  select {
+    font-size: 16px;
+  }
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: 13.5px;
+  color: var(--color-ink);
+  background: var(--color-surface);
+  -webkit-font-smoothing: antialiased;
+}
+
+button {
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+/*
+ * Windows High Contrast / forced colours: the browser removes box-shadows and background
+ * colours, so anything that shows state only through those disappears. Give controls an
+ * outline, and mark "on" states with a heavier system-colour outline.
+ */
+@media (forced-colors: active) {
+  button:not(:focus-visible),
+  select,
+  summary {
+    outline: 1px solid ButtonText;
+    outline-offset: -1px;
+  }
+
+  [aria-pressed="true"],
+  [aria-selected="true"],
+  [aria-current="true"],
+  [data-over] {
+    outline: 3px solid Highlight !important;
+    outline-offset: -3px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition-duration: 0.001ms !important;
+    animation-duration: 0.001ms !important;
+  }
+}

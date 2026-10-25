@@ -1,0 +1,311 @@
+/* ============================================================
+   KANSO — style directions
+   Design tokens for the three visual directions.
+   Applied to <body data-theme="brutal|clean|atlassian">
+   ============================================================ */
+
+body {
+  --ui-font: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --display-font: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --title-weight: 650;
+  --title-size: 22px;
+  --title-tracking: -0.025em;
+
+  --bg: #ffffff;
+  --canvas: #fafafa;
+  --sidebar: #fafafa;
+  --surface: #ffffff;
+  --surface-2: #f4f4f5;
+  --text: #09090b;
+  --text-2: #3f3f46;
+  --muted: #71717a;
+  --faint: #a1a1aa;
+  --line: #e4e4e7;
+  --line-strong: #d4d4d8;
+
+  --primary: #2563eb;
+  --primary-hover: #1d4ed8;
+  --primary-fg: #ffffff;
+  --primary-soft: #eff6ff;
+  --accent: #8b5cf6;
+  --ring: #2563eb;
+
+  --column-bg: #f4f4f5;
+  --column-line: transparent;
+  --card-bg: #ffffff;
+  --card-line: #e4e4e7;
+  --card-border-w: 1px;
+  --card-shadow: 0 1px 2px rgba(9, 9, 11, 0.05);
+  --card-shadow-hover: 0 8px 20px -6px rgba(9, 9, 11, 0.14), 0 2px 4px rgba(9, 9, 11, 0.05);
+  --column-shadow: none;
+  --panel-shadow: 0 1px 2px rgba(9, 9, 11, 0.06);
+
+  --radius: 8px;
+  --radius-lg: 12px;
+  --radius-sm: 5px;
+  --border-w: 1px;
+  --sidebar-border-w: 1px;
+  --btn-radius: 7px;
+  --btn-border-w: 1px;
+  --btn-shadow: none;
+  --label-radius: 5px;
+  --label-border: 0 solid transparent;
+  --label-weight: 550;
+  --label-transform: none;
+  --label-size: 10.5px;
+  --label-tracking: 0.01em;
+
+  --topbar: #ffffff;
+  --nav-hover: #f0f0f2;
+  --nav-active: #e9e9ec;
+  --nav-active-fg: #09090b;
+  --sidebar-line: #e4e4e7;
+  --progress: #2563eb;
+
+  --col-head-bg: transparent;
+  --col-head-border: 0 solid transparent;
+  --col-line: transparent;
+  --col-pad: 8px;
+  --canvas-pattern: none;
+  --canvas-size: 18px 18px;
+
+  --tab-active-bg: #f1f1f3;
+  --tab-active-fg: #09090b;
+  --logo-border: 0 solid transparent;
+  --logo-shadow: none;
+  --logo-radius: 7px;
+  --logo-bar: #ffffff;
+  --brief-shadow: none;
+  --due-bg: #fef2f2;
+  --due-fg: #dc2626;
+  --due-border: 0 solid transparent;
+  --check: #16a34a;
+  --sprint-bg: #ffffff;
+  --sprint-line: #e4e4e7;
+}
+
+/* ------------------------------------------------------------
+   01 — NEOBRUTALIST
+   ------------------------------------------------------------ */
+body[data-theme="brutal"] {
+  --ui-font: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --display-font: "Archivo Black", "Arial Black", Impact, sans-serif;
+  --title-weight: 400;
+  --title-size: 27px;
+  --title-tracking: -0.01em;
+
+  --bg: #fffdf7;
+  --canvas: #f2eee3;
+  --sidebar: #ffd43b;
+  --surface: #fffdf7;
+  --surface-2: #f2eee3;
+  --text: #101010;
+  --text-2: #242424;
+  --muted: #4b4b4b;
+  --faint: #6b6b6b;
+  --line: #101010;
+  --line-strong: #101010;
+
+  --primary: #ffd43b;
+  --primary-hover: #ffe066;
+  --primary-fg: #101010;
+  --primary-soft: #fff3bf;
+  --accent: #ff6b9d;
+  --ring: #101010;
+
+  --column-bg: #fffdf7;
+  --column-line: #101010;
+  --card-bg: #ffffff;
+  --card-line: #101010;
+  --card-border-w: 2px;
+  --card-shadow: 4px 4px 0 #101010;
+  --card-shadow-hover: 6px 6px 0 #101010;
+  --column-shadow: 5px 5px 0 #101010;
+  --panel-shadow: 6px 6px 0 #101010;
+
+  --radius: 0px;
+  --radius-lg: 0px;
+  --radius-sm: 0px;
+  --border-w: 2px;
+  --sidebar-border-w: 3px;
+  --btn-radius: 0px;
+  --btn-border-w: 2px;
+  --btn-shadow: 3px 3px 0 #101010;
+  --label-radius: 0px;
+  --label-border: 1.5px solid #101010;
+  --label-weight: 800;
+  --label-transform: uppercase;
+  --label-size: 9px;
+  --label-tracking: 0.045em;
+
+  --topbar: #fffdf7;
+  --nav-hover: #ffdf63;
+  --nav-active: #101010;
+  --nav-active-fg: #ffd43b;
+  --sidebar-line: #101010;
+  --progress: #8ce99a;
+
+  --col-head-bg: var(--col-accent, #ffd43b);
+  --col-head-border: 0 solid transparent;
+  --col-line: #101010;
+  --col-pad: 8px;
+  --canvas-pattern: radial-gradient(rgba(16, 16, 16, 0.16) 1.2px, transparent 1.2px);
+  --canvas-size: 18px 18px;
+
+  --tab-active-bg: #101010;
+  --tab-active-fg: #ffd43b;
+  --logo-border: 2px solid #101010;
+  --logo-shadow: 2px 2px 0 #101010;
+  --logo-radius: 0px;
+  --logo-bar: #101010;
+  --brief-shadow: 4px 4px 0 #101010;
+  --due-bg: #ffb3b3;
+  --due-fg: #101010;
+  --due-border: 1.5px solid #101010;
+  --check: #0b7a3b;
+  --sprint-bg: #fffdf7;
+  --sprint-line: #101010;
+}
+
+/* Per-column accents — loud in neobrutalist, quiet elsewhere */
+.column:nth-child(1) { --col-accent: #ffd43b; }
+.column:nth-child(2) { --col-accent: #7cc4fa; }
+.column:nth-child(3) { --col-accent: #ff90b3; }
+.column:nth-child(4) { --col-accent: #8ce99a; }
+
+body[data-theme="clean"] .column { --col-accent: #a1a1aa; }
+body[data-theme="atlassian"] .column { --col-accent: #8590a2; }
+
+/* Label palette — the raw colour; each theme decides how to apply it */
+.lbl-design { --lc: #ec4899; }
+.lbl-frontend { --lc: #3b82f6; }
+.lbl-research { --lc: #8b5cf6; }
+.lbl-content { --lc: #10b981; }
+.lbl-qa { --lc: #f59e0b; }
+.lbl-prototype { --lc: #f97316; }
+.lbl-priority { --lc: #ef4444; }
+
+body[data-theme="brutal"] .lbl-design { --lc: #ff90b3; }
+body[data-theme="brutal"] .lbl-frontend { --lc: #7cc4fa; }
+body[data-theme="brutal"] .lbl-research { --lc: #c3a6ff; }
+body[data-theme="brutal"] .lbl-content { --lc: #8ce99a; }
+body[data-theme="brutal"] .lbl-qa { --lc: #ffc078; }
+body[data-theme="brutal"] .lbl-prototype { --lc: #ffb366; }
+body[data-theme="brutal"] .lbl-priority { --lc: #ffb3b3; }
+
+/* ------------------------------------------------------------
+   02 — PRECISION (clean / shadcn-flavoured)
+   ------------------------------------------------------------ */
+body[data-theme="clean"] {
+  --ui-font: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --display-font: "Inter", system-ui, sans-serif;
+  --title-weight: 650;
+  --title-size: 23px;
+  --title-tracking: -0.03em;
+
+  --bg: #ffffff;
+  --canvas: #fafafa;
+  --sidebar: #fafafa;
+  --surface: #ffffff;
+  --surface-2: #f4f4f5;
+  --text: #09090b;
+  --text-2: #3f3f46;
+  --muted: #71717a;
+  --faint: #a1a1aa;
+  --line: #e4e4e7;
+  --line-strong: #d4d4d8;
+
+  --primary: #2563eb;
+  --primary-hover: #1d4ed8;
+  --primary-fg: #ffffff;
+  --primary-soft: #eff6ff;
+  --accent: #8b5cf6;
+  --ring: #2563eb;
+
+  --column-bg: #f4f4f5;
+  --column-line: transparent;
+  --card-bg: #ffffff;
+  --card-line: #e4e4e7;
+  --card-shadow: 0 1px 2px rgba(9, 9, 11, 0.05);
+  --card-shadow-hover: 0 8px 20px -6px rgba(9, 9, 11, 0.14), 0 2px 4px rgba(9, 9, 11, 0.05);
+
+  --radius: 8px;
+  --radius-lg: 12px;
+  --radius-sm: 5px;
+  --btn-radius: 7px;
+  --btn-border-w: 1px;
+  --label-radius: 5px;
+  --label-weight: 550;
+  --label-size: 10.5px;
+  --label-tracking: 0.01em;
+
+  --nav-active: #e9e9ec;
+  --nav-active-fg: #09090b;
+  --tab-active-bg: #f1f1f3;
+  --tab-active-fg: #09090b;
+  --logo-radius: 7px;
+  --progress: #2563eb;
+}
+
+/* ------------------------------------------------------------
+   03 — FAMILIAR (Atlassian / Jira / Trello)
+   ------------------------------------------------------------ */
+body[data-theme="atlassian"] {
+  --ui-font: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --display-font: "Inter", system-ui, sans-serif;
+  --title-weight: 600;
+  --title-size: 21px;
+  --title-tracking: -0.015em;
+
+  --bg: #ffffff;
+  --canvas: #f7f8f9;
+  --sidebar: #ffffff;
+  --surface: #ffffff;
+  --surface-2: #f1f2f4;
+  --text: #172b4d;
+  --text-2: #44546f;
+  --muted: #626f86;
+  --faint: #8590a2;
+  --line: #dcdfe4;
+  --line-strong: #b3b9c4;
+
+  --primary: #0c66e4;
+  --primary-hover: #0055cc;
+  --primary-fg: #ffffff;
+  --primary-soft: #e9f2ff;
+  --accent: #22a06b;
+  --ring: #388bff;
+
+  --column-bg: transparent;
+  --column-line: transparent;
+  --card-bg: #ffffff;
+  --card-line: #dcdfe4;
+  --card-shadow: 0 1px 1px rgba(9, 30, 66, 0.08), 0 0 1px rgba(9, 30, 66, 0.12);
+  --card-shadow-hover: 0 4px 10px rgba(9, 30, 66, 0.14);
+  --column-shadow: none;
+  --panel-shadow: 0 1px 2px rgba(9, 30, 66, 0.08);
+
+  --radius: 3px;
+  --radius-lg: 6px;
+  --radius-sm: 3px;
+  --border-w: 1px;
+  --btn-radius: 3px;
+  --btn-border-w: 1px;
+  --label-radius: 3px;
+  --label-weight: 600;
+  --label-size: 10.5px;
+  --label-tracking: 0.005em;
+
+  --topbar: #ffffff;
+  --nav-hover: #f1f2f4;
+  --nav-active: #e9f2ff;
+  --nav-active-fg: #0c66e4;
+  --sidebar-line: #dcdfe4;
+  --progress: #0c66e4;
+  --tab-active-bg: transparent;
+  --tab-active-fg: #0c66e4;
+  --logo-radius: 6px;
+  --logo-bar: #ffffff;
+  --sprint-bg: #ffffff;
+  --sprint-line: #dcdfe4;
+}

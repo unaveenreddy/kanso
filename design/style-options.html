@@ -1,0 +1,552 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kanso — style directions</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/themes.css">
+  <link rel="stylesheet" href="styles/base.css">
+  <link rel="stylesheet" href="styles/app.css">
+</head>
+<body data-theme="brutal">
+
+  <svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true">
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.35-4.35"/></symbol>
+    <symbol id="i-bell" viewBox="0 0 24 24"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 2.8 2.9 5.9 6.5.9-4.7 4.6 1.1 6.5-5.8-3.1-5.8 3.1 1.1-6.5L2.6 9.6l6.5-.9z"/></symbol>
+    <symbol id="i-more" viewBox="0 0 24 24"><circle cx="5" cy="12" r="1.4" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="1.4" fill="currentColor" stroke="none"/><circle cx="19" cy="12" r="1.4" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-filter" viewBox="0 0 24 24"><path d="M3 5h18l-7 8.4V20l-4-1.6v-5.2z"/></symbol>
+    <symbol id="i-sort" viewBox="0 0 24 24"><path d="M8 4v16m0 0-3-3m3 3 3-3M16 20V4m0 0-3 3m3-3 3 3"/></symbol>
+    <symbol id="i-group" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="16" rx="2"/><path d="M16 2.5v4M8 2.5v4M3 10h18"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="i-check-circle" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></symbol>
+    <symbol id="i-message" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></symbol>
+    <symbol id="i-paperclip" viewBox="0 0 24 24"><path d="M21.4 11.05 12.2 20.2a6 6 0 0 1-8.5-8.5l9.2-9.2a4 4 0 0 1 5.7 5.7l-9.2 9.2a2 2 0 0 1-2.8-2.8l8.5-8.5"/></symbol>
+    <symbol id="i-checklist" viewBox="0 0 24 24"><path d="M9 11l2.5 2.5L21 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></symbol>
+    <symbol id="i-board" viewBox="0 0 24 24"><rect x="3" y="3" width="5" height="18" rx="1"/><rect x="10" y="3" width="5" height="12" rx="1"/><rect x="17" y="3" width="4" height="15" rx="1"/></symbol>
+    <symbol id="i-list" viewBox="0 0 24 24"><path d="M8 6h13M8 12h13M8 18h13"/><circle cx="4" cy="6" r=".9" fill="currentColor" stroke="none"/><circle cx="4" cy="12" r=".9" fill="currentColor" stroke="none"/><circle cx="4" cy="18" r=".9" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-timeline" viewBox="0 0 24 24"><path d="M4 6h8M4 12h14M4 18h5"/><circle cx="15" cy="6" r="1.6"/><circle cx="21" cy="12" r="1.6"/><circle cx="12" cy="18" r="1.6"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h17M8 16l4-5 3 3 5-7"/></symbol>
+    <symbol id="i-inbox" viewBox="0 0 24 24"><path d="m2 12 3.5-7A2 2 0 0 1 7.3 4h9.4a2 2 0 0 1 1.8 1L22 12v6a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z"/><path d="M2 12h5l2 3h6l2-3h5"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
+    <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="9" cy="6" r="2"/><circle cx="15" cy="12" r="2"/><circle cx="7" cy="18" r="2"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></symbol>
+    <symbol id="i-chev-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-chev-right" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-sparkle" viewBox="0 0 24 24"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M5.6 5.6l2.8 2.8M15.6 15.6l2.8 2.8M18.4 5.6l-2.8 2.8M8.4 15.6l-2.8 2.8"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+    <symbol id="i-share" viewBox="0 0 24 24"><path d="M4 12v7a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7"/><path d="m16 6-4-4-4 4M12 2v14"/></symbol>
+    <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r=".9" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-drag" viewBox="0 0 24 24"><circle cx="9" cy="6" r="1" fill="currentColor" stroke="none"/><circle cx="15" cy="6" r="1" fill="currentColor" stroke="none"/><circle cx="9" cy="12" r="1" fill="currentColor" stroke="none"/><circle cx="15" cy="12" r="1" fill="currentColor" stroke="none"/><circle cx="9" cy="18" r="1" fill="currentColor" stroke="none"/><circle cx="15" cy="18" r="1" fill="currentColor" stroke="none"/></symbol>
+  </svg>
+
+  <header class="switcher">
+    <div class="switch-brand">
+      <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+      <div><strong>Kanso</strong><small>Style directions</small></div>
+    </div>
+    <div class="switch-options" role="tablist" aria-label="Visual direction">
+      <button class="switch-btn is-active" data-set="brutal" role="tab" aria-selected="true">
+        <span class="sw-num">01</span>
+        <span class="sw-body"><strong>Neobrutalist</strong><small>Bold · Playful · Loud</small></span>
+      </button>
+      <button class="switch-btn" data-set="clean" role="tab" aria-selected="false">
+        <span class="sw-num">02</span>
+        <span class="sw-body"><strong>Precision</strong><small>Calm · Dense · Modern</small></span>
+      </button>
+      <button class="switch-btn" data-set="atlassian" role="tab" aria-selected="false">
+        <span class="sw-num">03</span>
+        <span class="sw-body"><strong>Familiar</strong><small>Jira · Trello · Enterprise</small></span>
+      </button>
+    </div>
+    <div class="sw-hint">Switch with <kbd>1</kbd><kbd>2</kbd><kbd>3</kbd></div>
+  </header>
+
+  <main class="stage">
+    <div class="stage-head">
+      <div>
+        <div class="kicker" id="styleKicker">Style direction 01 · Bold</div>
+        <h1 class="stage-title" id="styleName">Neobrutalist</h1>
+        <p class="stage-desc" id="styleDesc">Chunky borders, hard shadows and loud labels. The board feels like a physical object you want to touch.</p>
+      </div>
+      <div class="same-hint"><span>Same board, same content</span><b>·</b><span>Click any card to open it</span></div>
+    </div>
+
+    <section class="frame" aria-label="Kanban app preview">
+      <div class="chrome">
+        <div class="traffic" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div class="url"><svg class="icon"><use href="#i-lock"/></svg>kanso.app/studio/boards/website-redesign</div>
+        <div class="chrome-right"><svg class="icon"><use href="#i-drag"/></svg><span>Preview</span></div>
+      </div>
+
+      <div class="app" id="app">
+        <div class="globalbar" aria-hidden="true">
+          <span class="gb-mark"><i></i><i></i><i></i></span>
+          <span class="gb-brand">Kanso</span>
+          <nav class="gb-nav">
+            <span class="gb-item">Your work</span>
+            <span class="gb-item is-active">Projects</span>
+            <span class="gb-item">Filters</span>
+            <span class="gb-item">Dashboards</span>
+          </nav>
+          <div class="gb-right">
+            <span class="gb-search"><svg class="icon"><use href="#i-search"/></svg>Search</span>
+            <span class="gb-create"><svg class="icon"><use href="#i-plus"/></svg>Create</span>
+            <span class="gb-icon"><svg class="icon"><use href="#i-bell"/></svg><i class="gb-dot"></i></span>
+            <span class="gb-help">?</span>
+            <span class="av av-1">N</span>
+          </div>
+        </div>
+
+        <aside class="sidebar">
+          <div class="side-brand">
+            <span class="logo" aria-hidden="true"><i></i><i></i><i></i></span>
+            <div class="brand-text"><strong>Kanso</strong><span>Naveen Studio</span></div>
+            <svg class="icon side-chev"><use href="#i-chev-down"/></svg>
+          </div>
+
+          <button class="side-search">
+            <svg class="icon"><use href="#i-search"/></svg>
+            <span>Search</span>
+            <kbd>Ctrl K</kbd>
+          </button>
+
+          <nav class="nav" aria-label="Main">
+            <button class="nav-item"><svg class="icon"><use href="#i-inbox"/></svg><span>Inbox</span><span class="nav-badge">3</span></button>
+            <button class="nav-item"><svg class="icon"><use href="#i-user"/></svg><span>My tasks</span></button>
+            <button class="nav-item is-active"><svg class="icon"><use href="#i-board"/></svg><span>Boards</span></button>
+            <button class="nav-item"><svg class="icon"><use href="#i-clock"/></svg><span>Timeline</span></button>
+            <button class="nav-item"><svg class="icon"><use href="#i-chart"/></svg><span>Insights</span></button>
+          </nav>
+
+          <div class="side-section">
+            <div class="side-label"><span>Favorites</span><svg class="icon icon-fill" style="color:#f59e0b"><use href="#i-star"/></svg></div>
+            <button class="side-item is-current"><span class="side-dot" style="background:#8b5cf6"></span>Website Redesign<span class="side-count">12</span></button>
+            <button class="side-item"><span class="side-dot" style="background:#0ea5e9"></span>Mobile App<span class="side-count">8</span></button>
+          </div>
+
+          <div class="side-section">
+            <div class="side-label"><span>Boards</span><svg class="icon"><use href="#i-plus"/></svg></div>
+            <button class="side-item"><span class="side-dot" style="background:#f59e0b"></span>Marketing Site</button>
+            <button class="side-item"><span class="side-dot" style="background:#10b981"></span>Design System</button>
+            <button class="side-item"><span class="side-dot" style="background:#ec4899"></span>Growth Experiments</button>
+          </div>
+
+          <div class="sprint-card">
+            <div class="sprint-top">
+              <span><svg class="icon"><use href="#i-target"/></svg>Launch sprint</span>
+              <strong>6d</strong>
+            </div>
+            <div class="sprint-bar"><i style="width:62%"></i></div>
+            <p>18 of 29 tasks done</p>
+          </div>
+
+          <div class="side-foot">
+            <span class="av av-1" title="Naveen R.">N</span>
+            <div class="me"><strong>Naveen R.</strong><span>Personal workspace</span></div>
+            <button class="icon-btn" aria-label="Settings"><svg class="icon"><use href="#i-sliders"/></svg></button>
+          </div>
+        </aside>
+
+        <div class="main">
+          <header class="topbar">
+            <button class="icon-btn" aria-label="Toggle sidebar"><svg class="icon"><use href="#i-menu"/></svg></button>
+            <div class="crumbs">
+              <span>Naveen Studio</span>
+              <svg class="icon"><use href="#i-chev-right"/></svg>
+              <span class="crumb-hide">Boards</span>
+              <svg class="icon"><use href="#i-chev-right"/></svg>
+              <b>Website Redesign</b>
+            </div>
+            <div class="topbar-spacer"></div>
+            <div class="top-actions">
+              <div class="avatars top-avatars" aria-label="Board members">
+                <span class="av av-2" title="Anya Patel">A</span>
+                <span class="av av-3" title="Milo Chen">M</span>
+                <span class="av av-1" title="Naveen R.">N</span>
+              </div>
+              <span class="bell-wrap">
+                <button class="icon-btn" aria-label="Notifications"><svg class="icon"><use href="#i-bell"/></svg></button>
+                <span class="ping" aria-hidden="true"></span>
+              </span>
+              <button class="btn btn-ghost btn-sm share-btn"><svg class="icon"><use href="#i-share"/></svg><span>Share</span></button>
+              <button class="btn btn-primary btn-sm"><svg class="icon"><use href="#i-plus"/></svg>New card</button>
+            </div>
+          </header>
+
+          <div class="board-head">
+            <div class="board-title-row">
+              <div>
+                <div class="board-kicker">Marketing · Q4 launch</div>
+                <div class="title-line">
+                  <h1 class="board-title">Website Redesign</h1>
+                  <button class="star-btn" aria-label="Unstar board"><svg class="icon icon-fill"><use href="#i-star"/></svg></button>
+                  <span class="private-pill"><svg class="icon"><use href="#i-lock"/></svg>Private</span>
+                </div>
+                <p class="board-sub">Refresh the marketing site for Nimbus 2.0<span class="dot"></span>12 cards<span class="dot"></span>Updated 2h ago</p>
+              </div>
+              <div class="head-actions">
+                <div class="avatars head-avatars" aria-label="Members">
+                  <span class="av av-2" title="Anya Patel">A</span>
+                  <span class="av av-3" title="Milo Chen">M</span>
+                  <span class="av av-1" title="Naveen R.">N</span>
+                  <span class="av av-more" title="2 more">+2</span>
+                </div>
+                <button class="icon-btn" aria-label="Board menu"><svg class="icon"><use href="#i-more"/></svg></button>
+              </div>
+            </div>
+
+            <div class="board-toolbar">
+              <div class="tabs" role="tablist" aria-label="Views">
+                <button class="tab is-active" role="tab" aria-selected="true"><svg class="icon"><use href="#i-board"/></svg><span>Board</span></button>
+                <button class="tab" role="tab" aria-selected="false"><svg class="icon"><use href="#i-list"/></svg><span>List</span></button>
+                <button class="tab" role="tab" aria-selected="false"><svg class="icon"><use href="#i-timeline"/></svg><span>Timeline</span></button>
+                <button class="tab" role="tab" aria-selected="false"><svg class="icon"><use href="#i-calendar"/></svg><span>Calendar</span></button>
+                <button class="tab" role="tab" aria-selected="false"><svg class="icon"><use href="#i-chart"/></svg><span>Insights</span></button>
+              </div>
+              <div class="toolbar-right">
+                <button class="tool-btn"><svg class="icon"><use href="#i-filter"/></svg>Filter<span class="tool-badge">2</span></button>
+                <button class="tool-btn"><svg class="icon"><use href="#i-sort"/></svg>Sort</button>
+                <button class="tool-btn"><svg class="icon"><use href="#i-group"/></svg>Group</button>
+                <span class="tool-divider"></span>
+                <button class="icon-btn" aria-label="Search cards"><svg class="icon"><use href="#i-search"/></svg></button>
+              </div>
+            </div>
+          </div>
+
+          <div class="board" aria-label="Board columns">
+            <section class="column" aria-label="Backlog">
+              <header class="col-head">
+                <span class="col-dot" aria-hidden="true"></span>
+                <h2 class="col-title">Backlog</h2>
+                <span class="count">4</span>
+                <div class="col-actions">
+                  <button class="icon-btn" aria-label="Add card to Backlog"><svg class="icon"><use href="#i-plus"/></svg></button>
+                  <button class="icon-btn" aria-label="Backlog options"><svg class="icon"><use href="#i-more"/></svg></button>
+                </div>
+              </header>
+              <div class="col-cards">
+                <article class="card" data-col="Backlog" tabindex="0" role="button" aria-label="Open card: Audit current IA and page inventory">
+                  <div class="labels"><span class="label lbl-research">Research</span></div>
+                  <h3 class="card-title">Audit current IA and page inventory</h3>
+                  <div class="card-meta">
+                    <span class="meta-item due"><svg class="icon"><use href="#i-calendar"/></svg>Oct 28</span>
+                    <span class="meta-item"><svg class="icon"><use href="#i-checklist"/></svg>4/9</span>
+                    <span class="meta-item"><svg class="icon"><use href="#i-message"/></svg>3</span>
+                    <div class="avatars"><span class="av av-2" title="Anya">A</span><span class="av av-3" title="Milo">M</span></div>
+                  </div>
+                </article>
+
+                <article class="card" data-col="Backlog" tabindex="0" role="button" aria-label="Open card: Write copy for the new pricing page">
+                  <div class="labels"><span class="label lbl-content">Content</span></div>
+                  <h3 class="card-title">Write copy for the new pricing page</h3>
+                  <div class="card-meta">
+                    <span class="meta-item"><svg class="icon"><use href="#i-paperclip"/></svg>2</span>
+                    <span class="meta-item"><svg class="icon"><use href="#i-message"/></svg>1</span>
+                    <span class="meta-item due"><svg class="icon"><use href="#i-calendar"/></svg>Nov 3</span>
+                    <div class="avatars"><span class="av av-5" title="Sana">S</span></div>
+                  </div>
+                </article>
+
+                <article class="card" data-col="Backlog" tabindex="0" role="button" aria-label="Open card: Competitive teardown of onboarding flows">
+                  <div class="labels"><span class="label lbl-research">Research</span></div>
+                  <h3 class="card-title">Competitive teardown: onboarding flows</h3>
+                  <div class="card-meta">
+                    <span class="meta-item due"><svg class="icon"><use href="#i-calendar"/></svg>Nov 6</span>
+                    <span class="meta-item"><svg class="icon"><use href="#i-message"/></svg>4</span>
+                    <div class="avatars"><span class="av av-6" title="Jonas">J</span><span class="av av-2" title="Rhea">R</span></div>
+                  </div>
+                </article>
+
+                <article class="card" data-col="Backlog" tabindex="0" role="button" aria-label="Open card: Set up analytics events for launch">
+                  <div class="labels"><span class="label lbl-frontend">Frontend</span></div>
+                  <h3 class="card-title">Set up analytics events for launch</h3>
+                  <div class="card-meta">
+                    <span class="meta-item"><svg class="icon"><use href="#i-checklist"/></svg>0/6</span>
+                    <div class="avatars"><span class="av av-4" title="Dev">D</span></div>
+                  </div>
+                </article>
+              </div>
+              <button class="add-card"><svg class="icon"><use href="#i-plus"/></svg>Add card</button>
+            </section>
+
+            <section class="column" aria-label="In Progress">
+              <header class="col-head">
+                <span class="col-dot" aria-hidden="true"></span>
+                <h2 class="col-title">In Progress</h2>
+                <span class="count">3</span>
+                <span class="wip" title="WIP limit: 4 cards"><b>3</b>/4</span>
+                <div class="col-actions">
+                  <button class="icon-btn" aria-label="Add card to In Progress"><svg class="icon"><use href="#i-plus"/></svg></button>
+                  <button class="icon-btn" aria-label="In Progress options"><svg class="icon"><use href="#i-more"/></svg></button>
+                </div>
+              </header>
+              <div class="col-cards">
+                <article class="card" data-col="In Progress" tabindex="0" role="button" aria-label="Open card: Redesign dashboard empty states">
+                  <div class="labels"><span class="label lbl-design">Design</span></div>
+                  <h3 class="card-title">Redesign dashboard empty states</h3>
+                  <div class="card-progress"><span class="bar"><i style="width:50%"></i></span><span class="pct">50%</span></div>
+                  <div class="card-meta">
+                    <span class="meta-item due is-today"><svg class="icon"><use href="#i-calendar"/></svg>Today</span>
+                    <span class="meta-item"><svg class="icon"><use href="#i-checklist"/></svg>3/6</span>
+                    <span class="meta-item"><svg class="icon"><use href="#i-message"/></svg>5</span>
+                    <div class="avatars"><span class="av av-1" title="Naveen">N</span><span class="av av-6" title="Kai">K</span><span class="av av-more" title="1 more">+1</span></div>
+                  </div>
+                </article>
+
+                <article class="card" data-col="In Progress" tabindex="0" role="button" aria-label="Open card: Component library — buttons and inputs">
+                  <div class="labels"><span class="label lbl-design">Design</span><span class="label lbl-frontend">Frontend</span></div>
+                  <h3 class="card-title">Component library: buttons &amp; inputs</h3>
+                  <div class="card-meta">
+                    <span class="meta-item"><svg class="icon"><use href="#i-paperclip"/></svg>4</span>
+                    <span class="meta-item"><svg class="icon"><use href="#i-message"/></svg>2</span>
+                    <span class="meta-item due"><svg class="icon"><use href="#i-calendar"/></svg>Nov 12</span>
+                    <div class="avatars"><span class="av av-4" title="Dev">D</span></div>
+                  </div>
+                </article>
+
+                <article class="card" data-col="In Progress" tabindex="0" role="button" aria-label="Open card: Migrate marketing pages to the new layout">
+                  <div class="labels"><span class="label lbl-frontend">Frontend</span></div>
+                  <h3 class="card-title">Migrate marketing pages to the new layout</h3>
+                  <div class="card-progress"><span class="bar"><i style="width:40%"></i></span><span class="pct">40%</span></div>
+                  <div class="card-meta">
+                    <span class="meta-item"><svg class="icon"><use href="#i-message"/></svg>4</span>
+                    <span class="meta-item due"><svg class="icon"><use href="#i-calendar"/></svg>Nov 8</span>
+                    <div class="avatars"><span class="av av-3" title="Milo">M</span><span class="av av-5" title="Sana">S</span></div>
+                  </div>
+                </article>
+              </div>
+              <button class="add-card"><svg class="icon"><use href="#i-plus"/></svg>Add card</button>
+            </section>
+
+            <section class="column" aria-label="In Review">
+              <header class="col-head">
+                <span class="col-dot" aria-hidden="true"></span>
+                <h2 class="col-title">In Review</h2>
+                <span class="count">3</span>
+                <div class="col-actions">
+                  <button class="icon-btn" aria-label="Add card to In Review"><svg class="icon"><use href="#i-plus"/></svg></button>
+                  <button class="icon-btn" aria-label="In Review options"><svg class="icon"><use href="#i-more"/></svg></button>
+                </div>
+              </header>
+              <div class="col-cards">
+                <article class="card" data-col="In Review" tabindex="0" role="button" aria-label="Open card: Mobile nav prototype v2">
+                  <div class="card-cover" aria-hidden="true">
+                    <span class="phone p1"></span><span class="phone p2"></span><span class="phone p3"></span>
+                    <span class="cover-pill">Prototype · v2</span>
+                  </div>
+                  <div class="labels"><span class="label lbl-prototype">Prototype</span></div>
+                  <h3 class="card-title">Mobile nav prototype v2</h3>
+                  <div class="card-meta">
+                    <span class="meta-item due"><svg class="icon"><use href="#i-calendar"/></svg>Oct 26</span>
+                    <span class="meta-item"><svg class="icon"><use href="#i-message"/></svg>8</span>
+                    <div class="avatars"><span class="av av-4" title="Lena">L</span><span class="av av-2" title="Anya">A</span></div>
+                  </div>
+                </article>
+
+                <article class="card" data-col="In Review" tabindex="0" role="button" aria-label="Open card: Accessibility pass — colour contrast">
+                  <div class="labels"><span class="label lbl-qa">QA</span></div>
+                  <h3 class="card-title">Accessibility pass: colour contrast</h3>
+                  <div class="card-meta">
+                    <span class="meta-item due is-soon"><svg class="icon"><use href="#i-calendar"/></svg>Tomorrow</span>
+                    <span class="meta-item"><svg class="icon"><use href="#i-checklist"/></svg>6/8</span>
+                    <div class="avatars"><span class="av av-3" title="Milo">M</span><span class="av av-6" title="Jonas">J</span></div>
+                  </div>
+                </article>
+
+                <article class="card" data-col="In Review" tabindex="0" role="button" aria-label="Open card: Pricing page hero copy">
+                  <div class="labels"><span class="label lbl-content">Content</span></div>
+                  <h3 class="card-title">Pricing page hero copy</h3>
+                  <div class="card-meta">
+                    <span class="meta-item"><svg class="icon"><use href="#i-message"/></svg>2</span>
+                    <span class="meta-item"><svg class="icon"><use href="#i-check-circle"/></svg>2 approvals</span>
+                    <div class="avatars"><span class="av av-5" title="Sana">S</span></div>
+                  </div>
+                </article>
+              </div>
+              <button class="add-card"><svg class="icon"><use href="#i-plus"/></svg>Add card</button>
+            </section>
+
+            <section class="column" aria-label="Done">
+              <header class="col-head">
+                <span class="col-dot" aria-hidden="true"></span>
+                <h2 class="col-title">Done</h2>
+                <span class="count">2</span>
+                <div class="col-actions">
+                  <button class="icon-btn" aria-label="Add card to Done"><svg class="icon"><use href="#i-plus"/></svg></button>
+                  <button class="icon-btn" aria-label="Done options"><svg class="icon"><use href="#i-more"/></svg></button>
+                </div>
+              </header>
+              <div class="col-cards">
+                <article class="card is-done" data-col="Done" tabindex="0" role="button" aria-label="Open card: Kickoff and research synthesis">
+                  <div class="labels"><span class="label lbl-research">Research</span></div>
+                  <div class="done-row">
+                    <svg class="icon done-check"><use href="#i-check-circle"/></svg>
+                    <h3 class="card-title">Kickoff &amp; research synthesis</h3>
+                  </div>
+                  <div class="card-meta">
+                    <span class="meta-item"><svg class="icon"><use href="#i-check"/></svg>Oct 20</span>
+                    <div class="avatars"><span class="av av-1" title="Naveen">N</span><span class="av av-2" title="Anya">A</span></div>
+                  </div>
+                </article>
+
+                <article class="card is-done" data-col="Done" tabindex="0" role="button" aria-label="Open card: Brand direction — three moodboards">
+                  <div class="labels"><span class="label lbl-design">Design</span></div>
+                  <div class="done-row">
+                    <svg class="icon done-check"><use href="#i-check-circle"/></svg>
+                    <h3 class="card-title">Brand direction: 3 moodboards</h3>
+                  </div>
+                  <div class="card-meta">
+                    <span class="meta-item"><svg class="icon"><use href="#i-paperclip"/></svg>3</span>
+                    <span class="meta-item"><svg class="icon"><use href="#i-check"/></svg>Oct 18</span>
+                    <div class="avatars"><span class="av av-1" title="Naveen">N</span><span class="av av-5" title="Sana">S</span></div>
+                  </div>
+                </article>
+              </div>
+              <button class="add-card"><svg class="icon"><use href="#i-plus"/></svg>Add card</button>
+            </section>
+
+            <button class="add-list"><svg class="icon"><use href="#i-plus"/></svg>Add list</button>
+          </div>
+
+          <div class="scrim" id="scrim"></div>
+          <aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle" aria-hidden="true" tabindex="-1">
+            <div class="drawer-top">
+              <span class="drawer-crumb" id="drawerCol">In Progress</span>
+              <button class="icon-btn" id="drawerClose" aria-label="Close card"><svg class="icon"><use href="#i-x"/></svg></button>
+            </div>
+            <div class="drawer-scroll">
+              <div class="labels" id="drawerLabels"><span class="label lbl-design">Design</span></div>
+              <h2 class="drawer-title" id="drawerTitle">Redesign dashboard empty states</h2>
+
+              <div class="drawer-fields">
+                <div class="field-row">
+                  <span class="fr-label"><svg class="icon"><use href="#i-users"/></svg>Assignees</span>
+                  <div class="avatars">
+                    <span class="av av-1" title="Naveen">N</span><span class="av av-6" title="Kai">K</span><span class="av av-more">+1</span>
+                  </div>
+                </div>
+                <div class="field-row">
+                  <span class="fr-label"><svg class="icon"><use href="#i-calendar"/></svg>Due date</span>
+                  <span class="chip"><svg class="icon"><use href="#i-clock"/></svg>Today, Oct 24</span>
+                </div>
+                <div class="field-row">
+                  <span class="fr-label"><svg class="icon"><use href="#i-filter"/></svg>Priority</span>
+                  <span class="label lbl-priority">High</span>
+                </div>
+              </div>
+
+              <section class="drawer-section">
+                <h4>Description</h4>
+                <p>Rework the first-run experience for the dashboard. Replace illustration-only states with a short setup checklist, one primary action, and an optional link to sample data.</p>
+              </section>
+
+              <section class="drawer-section">
+                <h4>Checklist <span>3 of 6</span></h4>
+                <div class="checklist">
+                  <label class="check-item is-done"><input type="checkbox" checked><span>Audit current empty states</span></label>
+                  <label class="check-item is-done"><input type="checkbox" checked><span>Sketch three possible directions</span></label>
+                  <label class="check-item is-done"><input type="checkbox" checked><span>Review with Anya &amp; Milo</span></label>
+                  <label class="check-item"><input type="checkbox"><span>Design final high-fidelity screens</span></label>
+                </div>
+              </section>
+
+              <section class="drawer-section">
+                <h4>Activity</h4>
+                <div class="comment">
+                  <span class="av av-2">A</span>
+                  <div class="comment-body">
+                    <strong>Anya Patel</strong><time>2h ago</time>
+                    <p>Pulled the patterns into Figma — pages 12–14. The checklist variant tested best with new accounts.</p>
+                  </div>
+                </div>
+                <div class="comment">
+                  <span class="av av-1">N</span>
+                  <div class="comment-body">
+                    <strong>Naveen R.</strong><time>48m ago</time>
+                    <p>Agreed. Let’s keep “load sample data” secondary — it competes with the main action.</p>
+                  </div>
+                </div>
+              </section>
+            </div>
+            <footer class="drawer-foot">
+              <textarea aria-label="Comment" placeholder="Write a comment…"></textarea>
+              <div class="foot-actions">
+                <button class="btn btn-ghost btn-sm">Cancel</button>
+                <button class="btn btn-primary btn-sm"><svg class="icon"><use href="#i-message"/></svg>Comment</button>
+              </div>
+            </footer>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="tokens" aria-label="Design language">
+      <div class="tokens-head">
+        <div><span class="kicker">Design language</span><h3 id="tokenTitle">Neobrutalist</h3></div>
+        <p>Core controls — same ingredients as the board.</p>
+      </div>
+      <div class="specimens">
+        <div>
+          <span class="spec-label">Palette</span>
+          <div class="swatches">
+            <span class="swatch swatch--primary"><i></i>Primary</span>
+            <span class="swatch swatch--accent"><i></i>Accent</span>
+            <span class="swatch swatch--ink"><i></i>Ink</span>
+            <span class="swatch swatch--line"><i></i>Border</span>
+            <span class="swatch swatch--surface"><i></i>Surface</span>
+          </div>
+        </div>
+        <div>
+          <span class="spec-label">Buttons</span>
+          <div class="spec-row">
+            <button class="btn btn-primary btn-sm"><svg class="icon"><use href="#i-plus"/></svg>New card</button>
+            <button class="btn btn-sm">Share</button>
+            <button class="btn btn-ghost btn-sm">Cancel</button>
+          </div>
+        </div>
+        <div>
+          <span class="spec-label">Field</span>
+          <input class="spec-input" value="Redesign empty states" aria-label="Card title sample">
+        </div>
+        <div>
+          <span class="spec-label">Labels</span>
+          <div class="spec-row">
+            <span class="label lbl-design">Design</span>
+            <span class="label lbl-frontend">Frontend</span>
+            <span class="label lbl-qa">QA</span>
+            <span class="label lbl-content">Content</span>
+          </div>
+        </div>
+        <div>
+          <span class="spec-label">People</span>
+          <div class="spec-row">
+            <div class="avatars">
+              <span class="av av-2">A</span><span class="av av-3">M</span><span class="av av-1">N</span><span class="av av-5">S</span>
+            </div>
+            <button class="av-add" aria-label="Add member">+</button>
+          </div>
+        </div>
+        <div>
+          <span class="spec-label">Progress</span>
+          <div class="spec-progress">
+            <span class="bar"><i style="width:64%"></i></span>
+            <span class="pct">64%</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="style-options.js"></script>
+</body>
+</html>
