@@ -158,7 +158,8 @@ describe("duplicate and archive from the card drawer", () => {
     fireEvent.click(screen.getByRole("button", { name: "Archive card" }));
 
     await waitFor(() => expect(screen.queryByRole("dialog")).toBeNull());
-    expect(screen.queryByRole("button", { name: /Open card: Pricing page hero copy/ })).toBeNull();
+    // The card plays a short exit animation, so wait for it to leave rather than checking at once.
+    await waitFor(() => expect(screen.queryByRole("button", { name: /Open card: Pricing page hero copy/ })).toBeNull());
 
     fireEvent.click(screen.getByRole("button", { name: "Archived (1)" }));
     const dialog = screen.getByRole("dialog", { name: "Archived" });
